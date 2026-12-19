@@ -8,4 +8,4 @@
 //  4. 비워 두면 체험 모드로 열려 로그인 없이 제작기를 바로 써 볼 수 있습니다.
 //     (화면 맨 위 안내 띠의 [제작기 바로 체험] 버튼)
 
-window.DHARMA_GAS_URL = '';
+window.DHARMA_GAS_URL = 'https://script.google.com/macros/s/AKfycbxqkT6dgkg9ZNbQI9RDFbOLjFSw_xz15yJibZZZQ2h-X6vSDq80J2S3-ejkSly5Xlk/exec';
