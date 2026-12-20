@@ -141,6 +141,14 @@ input:focus-visible,textarea:focus-visible,select:focus-visible,.btn:focus-visib
 .status.err{color:#9A3B3B;}
 .foot-note{margin:14px 4px 0;font-size:13.5px;color:var(--muted);line-height:1.6;}
 
+/* 사이트 하단 푸터 */
+.site-foot{margin-top:26px;padding-top:14px;border-top:1px solid var(--line);text-align:center;font-size:13.5px;line-height:1.7;color:var(--muted);}
+.site-foot p{margin:0;}
+.site-foot a{color:var(--accent);text-decoration:underline;text-underline-offset:2px;}
+.site-foot a:hover{color:var(--accent-dark);}
+.public-main .site-foot{margin-top:4px;}
+.site-foot--app{max-width:1280px;margin:0 auto;padding:14px 24px 36px;}
+
 @media (max-width:600px){
   .app-header{padding:24px 16px 4px;}
   .app-header h1{font-size:27px;}
@@ -337,6 +345,7 @@ img,canvas{max-width:100%;}
   .toolbar-btns .btn{flex:1 1 auto;}
   .notice-bar{margin:12px 14px 0;}
   .archive-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .site-foot--app{padding-left:14px;padding-right:14px;}
 }
 @media (max-width:380px){
   .archive-grid{grid-template-columns:minmax(0,1fr);}
@@ -401,6 +410,9 @@ img,canvas{max-width:100%;}
         </div>
       </div>
     </section>
+    <footer class="site-foot">
+      <p><a href="https://bachteardc-rgb.github.io/hwaeom/" target="_blank" rel="noopener noreferrer">화엄세계 — 복지계 DX·AX 경험 공유</a></p>
+    </footer>
   </main>
 </div>
 
@@ -431,6 +443,9 @@ img,canvas{max-width:100%;}
         <button type="button" class="text-btn" data-home="home">처음으로</button>
       </div>
     </section>
+    <footer class="site-foot">
+      <p><a href="https://bachteardc-rgb.github.io/hwaeom/" target="_blank" rel="noopener noreferrer">화엄세계 — 복지계 DX·AX 경험 공유</a></p>
+    </footer>
   </main>
 </div>
 
@@ -501,6 +516,9 @@ img,canvas{max-width:100%;}
         <button type="button" class="btn" data-home="home">처음으로</button>
       </div>
     </section>
+    <footer class="site-foot">
+      <p><a href="https://bachteardc-rgb.github.io/hwaeom/" target="_blank" rel="noopener noreferrer">화엄세계 — 복지계 DX·AX 경험 공유</a></p>
+    </footer>
   </main>
 </div>
 
@@ -840,6 +858,9 @@ img,canvas{max-width:100%;}
       </section>
     </div>
   </section>
+  <footer class="site-foot site-foot--app">
+    <p><a href="https://bachteardc-rgb.github.io/hwaeom/" target="_blank" rel="noopener noreferrer">화엄세계 — 복지계 DX·AX 경험 공유</a></p>
+  </footer>
 </div>
 
 <script>
@@ -1533,6 +1554,8 @@ img,canvas{max-width:100%;}
       + '.copy-wrap{margin-top:14px;}\n'
       + 'footer.foot{margin-top:30px;text-align:center;color:' + muted + ';font-size:15px;line-height:1.8;}\n'
       + 'footer.foot p{margin:0;}\n'
+      + 'footer.foot .foot-link{margin-top:8px;font-size:13.5px;}\n'
+      + 'footer.foot .foot-link a{color:' + muted + ';text-decoration:underline;text-underline-offset:2px;}\n'
       + '.foot-org{font-family:"Noto Serif KR",serif;font-weight:600;letter-spacing:.12em;color:' + t.pageAccent + ';font-size:16px;}\n'
       + '@media (max-width:380px){ .wrap{padding-left:14px;padding-right:14px;} .date{font-size:25px;} }\n';
 
@@ -1588,6 +1611,7 @@ img,canvas{max-width:100%;}
       + '  <footer class="foot">\n'
       + '    <p class="foot-org">' + escapeHtml(temple) + ' · 오늘의 법문</p>\n'
       + '    <p>오늘 하루 평안하시길 바랍니다.</p>\n'
+      + '    <p class="foot-link"><a href="https://bachteardc-rgb.github.io/hwaeom/" target="_blank" rel="noopener noreferrer">화엄세계 — 복지계 DX·AX 경험 공유</a></p>\n'
       + '  </footer>\n'
       + '</div>\n'
       + '<script>\n' + audioScript + '\n' + copyScript + '\n<\/script>\n'
