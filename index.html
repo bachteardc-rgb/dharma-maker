@@ -207,7 +207,9 @@ input:focus-visible,textarea:focus-visible,select:focus-visible,.btn:focus-visib
 .auth-panel .row .field + .field{margin-top:0;}
 .trial-box{margin-top:14px;padding:13px 16px 12px;background:var(--soft);border:1.5px solid #E6C3CD;border-radius:14px;}
 .trial-box .trial-title{display:block;margin:0 0 4px;font-size:14px;font-weight:700;color:var(--accent-dark);letter-spacing:.02em;line-height:1.4;}
-.trial-box .trial-cred{margin:0;font-size:17px;font-weight:600;color:var(--ink);line-height:1.75;}
+.trial-box .trial-cred{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;font-size:17px;font-weight:600;color:var(--ink);line-height:1.75;}
+.trial-box .cred-item{white-space:nowrap;}
+.trial-box .cred-dot{color:var(--muted);}
 .trial-box .trial-cred code{display:inline-block;font-family:ui-monospace,'D2Coding',Consolas,monospace;font-size:16.5px;font-weight:700;color:var(--accent-dark);background:#FFFFFF;border:1px solid var(--line);border-radius:7px;padding:0 8px;line-height:1.5;letter-spacing:.01em;}
 .trial-box .trial-note{margin:5px 0 0;font-size:13px;color:var(--muted);line-height:1.5;}
 .auth-links{display:flex;flex-direction:column;align-items:flex-start;gap:2px;margin-top:14px;}
@@ -433,7 +435,7 @@ img,canvas{max-width:100%;}
       <p class="hint">관리자 승인을 받은 계정만 로그인할 수 있습니다. 로그인하면 승인된 사찰 이름으로 법문을 만들고 기록을 저장할 수 있습니다.</p>
       <div class="trial-box" role="note" aria-label="시범판 체험 계정 안내">
         <span class="trial-title">시범판 체험 계정</span>
-        <p class="trial-cred">아이디 <code>admin</code> · 비밀번호 <code>admin1234</code></p>
+        <p class="trial-cred"><span class="cred-item">아이디 <code>admin</code></span><span class="cred-dot" aria-hidden="true">·</span><span class="cred-item">비밀번호 <code>admin1234</code></span></p>
         <p class="trial-note">정식 운영 전까지 테스트용으로 상시 안내합니다.</p>
       </div>
       <form id="loginForm" novalidate>
